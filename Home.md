@@ -6,10 +6,10 @@
 * Charalampos Doukas Fab10 repo (samples for Spark): [https://github.com/hdoukas/Fab10](https://github.com/hdoukas/Fab10)
 
 # Tutors
-- Charalampos Doukas: IoT
-- Matthias Wallnöfer: IoT, InTeGreen Node-RED plugin
-- Paolo Valleri: InTeGreen, Raspberry Pi
+- Charalampos Doukas: IoT (hardware + software), electronics
+- Matthias Wallnöfer: IoT (hardware + software), electronics, InTeGreen Node-RED plugin
+- Paolo Valleri: InTeGreen, Raspberry Pi, electronics
 - Patrick Bertolla: InTeGreen
 - Markus Windegger: SASA
-- Shaun Schutte: KNX, Raspberry Pi, Rapid Prototyping
-- Walter Weissensteiner: Rapid Prototyping
+- Shaun Schutte: KNX, Raspberry Pi, electronics, Rapid Prototyping
+- Walter Weissensteiner: Arduino, electronics, Rapid Prototyping
