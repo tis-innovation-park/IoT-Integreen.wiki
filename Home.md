@@ -5,6 +5,17 @@
 * HowTos by Create-NET Trento: [http://iotogether.compose-project.eu/?page_id=122](http://iotogether.compose-project.eu/?page_id=122)
 * Charalampos Doukas Fab10 repo (samples for Spark): [https://github.com/hdoukas/Fab10](https://github.com/hdoukas/Fab10)
 
+# Links
+- [http://www.opensasa.info](http://www.opensasa.info) - [http://sasabus.org/opendata](http://sasabus.org/opendata) - SASA public
+  transport data
+- [http://www.provinz.bz.it/informatik/kartografie/Geoportal.asp](http://www.provinz.bz.it/informatik/kartografie/Geoportal.asp) - "Dienste für
+  Tourismus" - Open GIS data of the province
+- [https://opengisdata.eu/datasets](https://opengisdata.eu/datasets) - Other South Tyrolean open data sets
+- [http://www.dati.gov.it/](http://www.dati.gov.it/), [http://dati.camera.it](http://dati.camera.it), [http://spcdata.digitpa.gov.it](http://spcdata.digitpa.gov.it)
+  - Italian open data catalogs
+- [http://publicdata.eu](http://publicdata.eu) - European open data catalog
+- [http://datacatalogs.org](http://datacatalogs.org), [http://datahub.io](http://datahub.io) - International open data catalogs
+
 # Tutors
 - Charalampos Doukas: IoT (hardware + software), electronics
 - Matthias Wallnöfer: IoT (hardware + software), electronics, InTeGreen Node-RED plugin
